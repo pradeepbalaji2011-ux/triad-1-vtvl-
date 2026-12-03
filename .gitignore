@@ -1,0 +1,9 @@
+# Build & test outputs
+*.exe
+*.o
+out_js.csv
+out_cpp.csv
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
