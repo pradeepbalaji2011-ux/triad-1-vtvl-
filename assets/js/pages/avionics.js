@@ -11,7 +11,7 @@
 
     rootEl.appendChild(pageHead('Avionics & Pin Map', 'Teensy 4.1 Sensors & Harness', 'Sensor sample rates, Teensy 4.1 pin assignments from assets/firmware/config.h, and 111-byte CRC16 telemetry layout.'));
 
-    rootEl.appendChild(callout('warn', '<strong>Pin 14 conflict in config.h:</strong> Both <code>Pins::GPS_TX</code> (line 22) and <code>Pins::ADC_VBAT</code> (line 34) are mapped to Teensy pin <code>14</code>. Reassign <code>GPS_TX</code>/<code>GPS_RX</code> before enabling GPS.'));
+    rootEl.appendChild(callout('ok', '<strong>Pin map verified:</strong> <code>GPS_TX</code>/<code>GPS_RX</code> are assigned to Serial5 (pins <code>20</code>/<code>21</code>), keeping ADC pins <code>A0..A3</code> (14..17) conflict-free.'));
 
     rootEl.appendChild(panel('Interactive Avionics Wiring', V.diagrams.wiring()));
 

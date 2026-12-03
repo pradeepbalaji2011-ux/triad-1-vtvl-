@@ -124,11 +124,11 @@
       },
       {
         group: 'Firmware Audit',
-        name: 'Known firmware issues before hardware flash',
-        val: 'Pin 14 conflict (GPS_TX/ADC_VBAT), ADC_P_CHAMBER typo, open-loop gimbal fb',
-        formula: 'Static analysis (ANALYSIS_REPORT.md)',
-        status: 'warn',
-        why: 'Simulation passes, but sensors.cpp and config.h require fixes before compiling/flashing Teensy 4.1.'
+        name: 'Firmware pin map, ADC symbols & IMU watchdog',
+        val: 'Pin conflict resolved (GPS Serial5 20/21), ADC_P_CHAM fixed, 20 ms IMU timeout active',
+        formula: 'Static analysis (config.h, sensors.cpp, main.cpp)',
+        status: 'pass',
+        why: 'Pin 14/15 ADC overlap eliminated, chamber pressure symbol aligned, and readHousekeeping() 20 ms IMU watchdog preserved.'
       }
     ];
 

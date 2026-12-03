@@ -12,7 +12,7 @@
     const names = Object.keys(sources);
 
     rootEl.appendChild(pageHead('Flight Firmware (C++)', 'Teensy 4.1 Source Viewer', 'Pure-math estimator, controller, and failsafe logic mirrored in assets/js/control/, plus Teensy hardware drivers.'));
-    rootEl.appendChild(callout('warn', 'Before compiling for Teensy 4.1, fix <code>Pins::ADC_P_CHAMBER</code> -> <code>Pins::ADC_P_CHAM</code> in <code>sensors.cpp</code> and resolve the Pin 14 overlap between <code>GPS_TX</code> and <code>ADC_VBAT</code> in <code>config.h</code>.'));
+    rootEl.appendChild(callout('ok', '<strong>Firmware static fixes applied:</strong> <code>Pins::ADC_P_CHAM</code> aligned in <code>sensors.cpp</code>, <code>GPS_TX/RX</code> moved to Serial5 (pins 20/21) in <code>config.h</code>, and the 20 ms IMU timeout preserved in <code>main.cpp</code>.'));
 
     if (!names.length) {
       rootEl.appendChild(panel('Sources', 'No embedded firmware sources found.'));

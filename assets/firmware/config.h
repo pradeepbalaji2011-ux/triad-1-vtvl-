@@ -19,8 +19,8 @@ namespace Pins {
   constexpr uint8_t RADIO_TX = 1;    // Serial1 TX1  -> radio RX
   constexpr uint8_t RANGE_RX = 7;    // Serial2 RX2  <- TFmini-S TX
   constexpr uint8_t RANGE_TX = 8;    // Serial2 TX2  -> TFmini-S RX
-  constexpr uint8_t GPS_TX   = 14;   // Serial3 TX3
-  constexpr uint8_t GPS_RX   = 15;   // Serial3 RX3
+  constexpr uint8_t GPS_RX   = 21;   // Serial5 RX5 (avoids A0/A1 pin 14-15 ADC conflict)
+  constexpr uint8_t GPS_TX   = 20;   // Serial5 TX5
   constexpr uint8_t SERVO_PITCH = 2; // PWM
   constexpr uint8_t SERVO_YAW   = 3; // PWM
   constexpr uint8_t V_LOX_MAIN  = 28; // high-side driver -> LOX ball valve

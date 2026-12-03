@@ -7,19 +7,21 @@
 
   const ROUTES = [
     { id: 'overview',     num: '01', title: 'Overview',          sub: 'Architecture & summary' },
-    { id: 'sim',          num: '02', title: '3D Flight Sim',     sub: '6-DOF closed loop' },
-    { id: 'parameters',   num: '03', title: 'Parameters',        sub: 'Live design config' },
-    { id: 'verification', num: '04', title: 'Verification',      sub: 'Design checks & V&V' },
-    { id: 'analysis',     num: '05', title: 'Analysis Report',   sub: 'Audit & findings' },
-    { id: 'mechanical',   num: '06', title: 'Mechanical',        sub: 'Structure, CG & legs' },
-    { id: 'propulsion',   num: '07', title: 'Propulsion',        sub: 'Engine & feed system' },
-    { id: 'electrical',   num: '08', title: 'Electrical',        sub: 'Power & link budget' },
-    { id: 'avionics',     num: '09', title: 'Avionics',          sub: 'Sensors & pin map' },
-    { id: 'firmware',     num: '10', title: 'Firmware',          sub: 'Teensy 4.1 C++ source' },
-    { id: 'hil',          num: '11', title: 'HIL Bench',         sub: 'Tilt pad & state test' },
-    { id: 'bom',          num: '12', title: 'BOM',               sub: 'Parts & mass rollup' },
-    { id: 'testing',      num: '13', title: 'Test & Safety',     sub: 'Checklists & FMEA' },
-    { id: 'resources',    num: '14', title: 'Resources',         sub: 'CLI tools & glossary' }
+    { id: 'design3d',     num: '02', title: '3D Design',         sub: 'Detailed CAD & exploded' },
+    { id: 'build',        num: '03', title: 'Build Guide',       sub: 'Step-by-step & joints' },
+    { id: 'sim',          num: '04', title: '3D Flight Sim',     sub: '6-DOF closed loop' },
+    { id: 'parameters',   num: '05', title: 'Parameters',        sub: 'Live design config' },
+    { id: 'verification', num: '06', title: 'Verification',      sub: 'Design checks & V&V' },
+    { id: 'analysis',     num: '07', title: 'Analysis Report',   sub: 'Audit & findings' },
+    { id: 'mechanical',   num: '08', title: 'Mechanical',        sub: 'Structure, CG & legs' },
+    { id: 'propulsion',   num: '09', title: 'Propulsion',        sub: 'Engine & feed system' },
+    { id: 'electrical',   num: '10', title: 'Electrical',        sub: 'Power & link budget' },
+    { id: 'avionics',     num: '11', title: 'Avionics',          sub: 'Sensors & pin map' },
+    { id: 'firmware',     num: '12', title: 'Firmware',          sub: 'Teensy 4.1 C++ source' },
+    { id: 'hil',          num: '13', title: 'HIL Bench',         sub: 'Tilt pad & state test' },
+    { id: 'bom',          num: '14', title: 'BOM',               sub: 'Parts & mass rollup' },
+    { id: 'testing',      num: '15', title: 'Test & Safety',     sub: 'Checklists & FMEA' },
+    { id: 'resources',    num: '16', title: 'Resources',         sub: 'CLI tools & glossary' }
   ];
 
   let activeCleanup = null;

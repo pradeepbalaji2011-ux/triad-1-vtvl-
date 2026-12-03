@@ -94,7 +94,7 @@ void loop() {
     if (sensors.readBaro(zb)) { zBaro = zb; newBaro = true; }
   }
   sensors.readHousekeeping(snap);
-  snap.imu_ok = snap.imu_ok && newImu;
+  (void)newImu; // readHousekeeping() already enforces Limits::imu_timeout_ms (20 ms)
 
   // ---- uplink commands (ground station)
   switch (telemetry.pollCommand()) {

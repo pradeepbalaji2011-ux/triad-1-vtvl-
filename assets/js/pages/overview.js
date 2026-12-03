@@ -28,10 +28,10 @@
     ]));
 
     const quick = el('div', { class: 'row mt' },
-      el('a', { href: '#/sim', class: 'btn btn-primary', text: 'Launch 3D Flight Simulator' }),
-      el('a', { href: '#/hil', class: 'btn', text: 'Open HIL Tilt Bench' }),
-      el('a', { href: '#/verification', class: 'btn', text: 'Run Design Verification' }),
-      el('a', { href: '#/analysis', class: 'btn', text: 'View Project Analysis Report' })
+      el('a', { href: '#/design3d', class: 'btn btn-primary', text: 'Inspect 3D Design' }),
+      el('a', { href: '#/build', class: 'btn', text: 'Step-by-Step Build Guide' }),
+      el('a', { href: '#/sim', class: 'btn', text: 'Launch 3D Flight Simulator' }),
+      el('a', { href: '#/verification', class: 'btn', text: 'Run Design Verification' })
     );
     rootEl.appendChild(quick);
 

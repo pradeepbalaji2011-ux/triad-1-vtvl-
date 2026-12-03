@@ -97,7 +97,7 @@ void Sensors::readHousekeeping(SensorSnapshot& s) {
   };
   s.p_lox_bar = pressure(Pins::ADC_P_LOX);
   s.p_fuel_bar = pressure(Pins::ADC_P_FUEL);
-  s.p_chamber_bar = pressure(Pins::ADC_P_CHAMBER);
+  s.p_chamber_bar = pressure(Pins::ADC_P_CHAM);
   s.vbat = readPin(Pins::ADC_VBAT) * cal_.adc_divider_vbat;
   s.prop_remaining = prop_;
   s.range_m = lastRange_m; s.range_valid = lastRangeValid;
